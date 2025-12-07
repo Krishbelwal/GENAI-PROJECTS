@@ -113,4 +113,5 @@ Your output should only contain the **final email text** — do not include expl
                 "Topic": Topic
             }) 
             EMAIL_GENERATOR = Modal.invoke(Instr)
+
             Emails = st.info(EMAIL_GENERATOR.content)
